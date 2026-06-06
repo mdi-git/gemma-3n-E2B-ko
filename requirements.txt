@@ -1,4 +1,4 @@
-# Verified working stack (RTX A5000 24GB, CUDA 12.x), 2026-06
+# Verified working stack (H100 80GB, CUDA 12.x), 2026-06
 # Install torch first from the CUDA index, then the rest:
 #   pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cu126
 #   pip install -r requirements.txt

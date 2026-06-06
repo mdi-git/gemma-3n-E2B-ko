@@ -3,7 +3,7 @@
 ## 1. 업로드된 모델
 - **HF 저장소**: https://huggingface.co/youlsa/gemma-3n-E2B-ko
 - **베이스 모델**: google/gemma-3n-E2B-it
-- **학습**: KoAlpaca v1.1a, QLoRA(bf16) 500 steps, RTX A5000
+- **학습**: KoAlpaca v1.1a, QLoRA(bf16) 500 steps, H100
 
 ## 2. Horangi 한국어 LLM 리더보드 (현재 활성, 권장)
 - **제출 폼**: https://forms.gle/MsWLGvNZJ8sHWF9m9

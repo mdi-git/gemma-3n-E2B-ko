@@ -2,7 +2,7 @@
 # Copyright (c) 2026 mdi-git. Licensed under CC BY-NC-SA 4.0.
 """
 Gemma 3n E2B QLoRA fine-tuning on Korean instruction data (KoAlpaca v1.1a).
-Target hardware: single RTX A5000 24GB.
+Target hardware: single H100 80GB.
 
 Env vars:
   MAX_STEPS   : number of training steps (default 500). Set to 5 for smoke test.
