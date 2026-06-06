@@ -63,7 +63,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="Gemma 3n E2B Korean API",
     description=(
-        "google/gemma-3n-E2B-it 를 한국어로 QLoRA 파인튜닝한 모델(youlsa/gemma-3n-E2B-ko)을 "
+        "google/gemma-3n-E2B-it 를 한국어로 QLoRA 파인튜닝한 모델(ION-Communications/gemma-3n-E2B-ko)을 "
         "REST로 호출하는 서버입니다. Swagger UI는 `/docs`, OpenAPI 스키마는 `/openapi.json`."
     ),
     version="1.0.0",

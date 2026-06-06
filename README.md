@@ -3,7 +3,7 @@
 `google/gemma-3n-E2B-it` 를 한국어 instruction 데이터로 **QLoRA(bf16) 추가 학습**하기 위한 코드 모음입니다.
 단일 GPU(검증 환경: NVIDIA H100 80GB)에서 학습 → 병합 → 검증 → Hugging Face 업로드까지 전 과정을 다룹니다.
 
-- 학습된 모델: https://huggingface.co/youlsa/gemma-3n-E2B-ko
+- 학습된 모델: https://huggingface.co/ION-Communications/gemma-3n-E2B-ko
 - 베이스 모델: `google/gemma-3n-E2B-it` (유효 파라미터 약 2B / 총 raw 약 5.46B)
 - 데이터: [KoAlpaca v1.1a](https://huggingface.co/datasets/beomi/KoAlpaca-v1.1a)
 

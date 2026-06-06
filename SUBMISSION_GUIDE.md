@@ -1,7 +1,7 @@
 # 리더보드 제출 가이드
 
 ## 1. 업로드된 모델
-- **HF 저장소**: https://huggingface.co/youlsa/gemma-3n-E2B-ko
+- **HF 저장소**: https://huggingface.co/ION-Communications/gemma-3n-E2B-ko
 - **베이스 모델**: google/gemma-3n-E2B-it
 - **학습**: KoAlpaca v1.1a, QLoRA(bf16) 500 steps, H100
 
@@ -9,8 +9,8 @@
 - **제출 폼**: https://forms.gle/MsWLGvNZJ8sHWF9m9
 - **문의 메일**: contact-kr@wandb.com
 - 폼에 입력할 내용(예상 항목):
-  - 모델 이름: `youlsa/gemma-3n-E2B-ko`
-  - Hugging Face 링크: https://huggingface.co/youlsa/gemma-3n-E2B-ko
+  - 모델 이름: `ION-Communications/gemma-3n-E2B-ko`
+  - Hugging Face 링크: https://huggingface.co/ION-Communications/gemma-3n-E2B-ko
   - 모델 유형: Open source / fine-tuned (Gemma 3n E2B 기반)
   - 라이선스: Gemma Terms of Use
   - 연락처: (본인 이메일)
