@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Model weights / data / outputs (too large for git)
+models/
+outputs/
+data/
+*.safetensors
+*.gguf
+*.bin
+*.parquet
+
+# Logs & caches
+logs/
+unsloth_compiled_cache/
+.cache/
+
+# Secrets — never commit tokens
+.hf_write_token
+*.token
+*_token
+.env
