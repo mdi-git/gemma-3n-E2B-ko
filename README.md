@@ -15,6 +15,7 @@
 | `merge_and_test.py` | LoRA 어댑터를 베이스에 병합하고 16bit 모델로 저장 |
 | `test_inference.py` | 병합 모델을 plain transformers로 로드해 한국어 생성 검증 |
 | `upload_to_hub.py` | 병합 모델을 Hugging Face Hub에 업로드 |
+| `serve_api.py` | FastAPI REST 서버 (Swagger UI 포함) |
 | `SUBMISSION_GUIDE.md` | 한국어 LLM 리더보드 제출 안내 |
 
 ## 설치
@@ -42,6 +43,34 @@ MERGED_DIR=./outputs/gemma3n-e2b-ko-merged python test_inference.py
 
 # 4) 업로드 (Write 토큰 필요)
 HF_WRITE_TOKEN=hf_xxx REPO_ID=youraccount/gemma-3n-E2B-ko python upload_to_hub.py
+```
+
+## REST API 서버 (FastAPI + Swagger)
+
+```bash
+pip install "fastapi" "uvicorn[standard]"
+# 로컬 병합 모델 또는 HF repo id 지정
+MODEL_ID=./outputs/gemma3n-e2b-ko-merged python serve_api.py
+# 또는: uvicorn serve_api:app --host 0.0.0.0 --port 8000
+```
+
+- **Swagger UI**: http://localhost:8000/docs
+- **OpenAPI 스키마**: http://localhost:8000/openapi.json
+- **ReDoc**: http://localhost:8000/redoc
+
+엔드포인트:
+
+| 메서드 | 경로 | 설명 |
+|---|---|---|
+| GET  | `/health` | 상태/모델/디바이스 확인 |
+| POST | `/generate` | 단일 프롬프트 생성 |
+| POST | `/chat` | 멀티턴 대화(system/user/assistant) |
+
+호출 예시:
+
+```bash
+curl -X POST http://localhost:8000/generate -H "Content-Type: application/json" \
+  -d '{"prompt":"한국의 수도는 어디인가요?","max_new_tokens":64,"do_sample":false}'
 ```
 
 ## ⚠️ 알아둘 점 (Gemma 3n 특이사항)

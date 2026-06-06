@@ -15,3 +15,7 @@ timm==1.0.27
 xformers==0.0.30
 pandas==3.0.3
 huggingface_hub
+
+# --- REST API serving (serve_api.py) ---
+fastapi
+uvicorn[standard]
